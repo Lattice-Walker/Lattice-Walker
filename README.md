@@ -28,8 +28,7 @@ I'm building a career in security leadership and GRC: risk management, security 
   
 | Area | Where to find it |
 |---|---|
-| Governance and risk writing | [Articles](https://lattice-walker.github.io/CipherOps/display_articles/articles.html) on CipherOps |
-| Notes from the field (cryptography, cybersecurity, networking) | [Field notes](https://lattice-walker.github.io/CipherOps/display_courses/courses.html) on CipherOps |
 | Hands-on technical projects | [Practical projects](https://lattice-walker.github.io/CipherOps/display_practicalprojects/practicalprojects.html) on CipherOps |
+| Governance and risk writing | [Articles](https://lattice-walker.github.io/CipherOps/display_articles/articles.html) on CipherOps |
 
 </div>
