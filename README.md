@@ -32,3 +32,8 @@ I'm building a career in security leadership and GRC: risk management, security 
 | Governance and risk writing | [Articles](https://lattice-walker.github.io/CipherOps/display_articles/articles.html) on CipherOps |
 
 </div>
+
+### Field Notes
+
+> [Field Notes](https://lattice-walker.github.io/Field-Notes/) is a collection of notes I've built up through hands-on experience and study, published as a resource for fellow students and other security practitioners.
+
