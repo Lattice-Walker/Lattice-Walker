@@ -35,5 +35,5 @@ I'm building a career in security leadership and GRC: risk management, security 
 
 ### Field Notes
 
-> [Field Notes](https://lattice-walker.github.io/Field-Notes/) is a collection of notes I've built up through hands-on experience and study, published as a resource for fellow students and other security practitioners.
+[Field Notes](https://lattice-walker.github.io/Field-Notes/) is a collection of notes I've built up through hands-on experience and study, published as a resource for fellow students and other security practitioners.
 
